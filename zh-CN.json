@@ -22,6 +22,10 @@
     "message": "此设备可能不是通用型 OnStep，使用中可能存在一定的兼容性问题。"
   },
   "errors": {
+    "FIRMWARE_BRIDGE_USB_REQUIRED": "请先通过 USB 直连设备，再刷写此 Wi-Fi 固件",
+    "FIRMWARE_BRIDGE_SESSION_CHANGED": "USB 直连会话已改变，请重新选择固件并确认刷写",
+    "FIRMWARE_BRIDGE_REJECTED": "设备拒绝进入串口透传模式",
+    "FIRMWARE_BRIDGE_PORT_BUSY": "此串口正在刷写 Wi-Fi 固件",
     "ASCOM_PLATFORM_MISSING": "未安装 ASCOM 平台，或平台无法加载。",
     "ASCOM_DRIVER_MISSING": "未安装此 ASCOM 驱动，请先安装对应驱动。",
     "ASCOM_DRIVER_CHECK_FAILED": "无法检查或加载此 ASCOM 驱动，请重试或重新安装。",

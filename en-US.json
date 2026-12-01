@@ -22,6 +22,10 @@
     "message": "This device may not be a standard OnStep device. Compatibility issues may occur during use."
   },
   "errors": {
+    "FIRMWARE_BRIDGE_USB_REQUIRED": "Connect the device directly via USB before flashing this Wi-Fi firmware.",
+    "FIRMWARE_BRIDGE_SESSION_CHANGED": "The USB connection has changed. Select the firmware again and confirm the flash.",
+    "FIRMWARE_BRIDGE_REJECTED": "The device refused to enter serial passthrough mode.",
+    "FIRMWARE_BRIDGE_PORT_BUSY": "This serial port is being used to flash Wi-Fi firmware.",
     "ASCOM_PLATFORM_MISSING": "ASCOM Platform is not installed or cannot be loaded.",
     "ASCOM_DRIVER_MISSING": "This ASCOM driver is not installed. Please install the corresponding driver.",
     "ASCOM_DRIVER_CHECK_FAILED": "Unable to check or load this ASCOM driver. Please try again or reinstall it.",

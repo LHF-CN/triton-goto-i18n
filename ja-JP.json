@@ -22,6 +22,10 @@
     "message": "この機器は標準的な OnStep 機器ではない可能性があります。使用中に互換性の問題が発生する場合があります。"
   },
   "errors": {
+    "FIRMWARE_BRIDGE_USB_REQUIRED": "この Wi-Fi ファームウェアを書き込む前に、デバイスを USB で直接接続してください。",
+    "FIRMWARE_BRIDGE_SESSION_CHANGED": "USB 接続が変更されました。ファームウェアを選び直し、書き込みを確定してください。",
+    "FIRMWARE_BRIDGE_REJECTED": "デバイスがシリアルパススルーモードへの切り替えを拒否しました。",
+    "FIRMWARE_BRIDGE_PORT_BUSY": "このシリアルポートは Wi-Fi ファームウェアの書き込みに使用中です。",
     "ASCOM_PLATFORM_MISSING": "ASCOM プラットフォームが未インストール、または読み込めません。",
     "ASCOM_DRIVER_MISSING": "この ASCOM ドライバーがインストールされていません。対応するドライバーをインストールしてください。",
     "ASCOM_DRIVER_CHECK_FAILED": "この ASCOM ドライバーを確認または読み込めません。再試行するか、再インストールしてください。",

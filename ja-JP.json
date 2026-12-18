@@ -836,6 +836,7 @@
       "gotoConfirmDetailed": "デバイスは「{{name}}」を指向します\n赤経: {{ra}}  赤緯: {{dec}}",
       "syncConfirmTitle": "同期の確認",
       "syncConfirm": "望遠鏡の位置を{{name}}に同期しますか？",
+      "movingTargetNote": "確定時の最新の座標を使用します。",
       "syncConfirmDetailed": "位置を「{{name}}」に同期しますか？\n\nこれによりデバイスの現在位置が更新されます。"
     }
   },

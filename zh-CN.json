@@ -840,6 +840,7 @@
       "gotoConfirmDetailed": "设备即将指向「{{name}}」\n赤经: {{ra}}  赤纬: {{dec}}",
       "syncConfirmTitle": "确认同步",
       "syncConfirm": "是否将望远镜位置同步到「{{name}}」？",
+      "movingTargetNote": "将使用确认时的最新坐标。",
       "syncConfirmDetailed": "确定要同步位置到「{{name}}」吗？\n\n这将更新设备的当前位置。"
     }
   },

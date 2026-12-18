@@ -840,6 +840,7 @@
       "gotoConfirmDetailed": "The mount will slew to \"{{name}}\"\nRA: {{ra}}  DEC: {{dec}}",
       "syncConfirmTitle": "Confirm Sync",
       "syncConfirm": "Sync mount position to {{name}}?",
+      "movingTargetNote": "The mount will use the latest coordinates when you confirm.",
       "syncConfirmDetailed": "Sync position to \"{{name}}\"?\n\nThis will update the mount's current position."
     }
   },

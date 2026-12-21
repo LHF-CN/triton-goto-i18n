@@ -210,6 +210,8 @@
     "deviceInfo": "Mount Info",
     "currentPointing": "Current Pointing",
     "geographicInfo": "Geographic Info",
+    "clockWarning": "Device Time Mismatch",
+    "clockMismatch": "The device clock differs significantly from this computer’s clock. Sync now?",
     "deviceStatusCard": "Mount Status",
     "telescopePreview": "Mount Preview",
     "telescopeZoomToolbar": "Mount preview zoom",

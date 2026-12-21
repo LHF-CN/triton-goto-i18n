@@ -210,6 +210,8 @@
     "deviceInfo": "设备信息",
     "currentPointing": "当前指向",
     "geographicInfo": "地理信息",
+    "clockWarning": "设备时间偏差",
+    "clockMismatch": "设备时间与本机系统时间偏差过大，是否立即同步？",
     "deviceStatusCard": "设备状态",
     "telescopePreview": "赤道仪预览",
     "telescopeZoomToolbar": "赤道仪预览缩放",

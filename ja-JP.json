@@ -209,6 +209,8 @@
     "deviceInfo": "デバイス情報",
     "currentPointing": "現在のポインティング",
     "geographicInfo": "地理情報",
+    "clockWarning": "デバイスの時刻のずれ",
+    "clockMismatch": "デバイスの時刻がこの PC の時刻と大きくずれています。今すぐ同期しますか？",
     "deviceStatusCard": "デバイス状態",
     "telescopePreview": "赤道儀プレビュー",
     "telescopeZoomToolbar": "赤道儀プレビューのズーム",
